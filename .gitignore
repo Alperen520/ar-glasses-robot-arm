@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# Rust build çıktıları
+/ar-drivers-rs/target/
+target/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editör / IDE
+.vscode/
+.idea/
+
+# Arduino derleme çıktıları
+build/
+*.bin
+*.elf
